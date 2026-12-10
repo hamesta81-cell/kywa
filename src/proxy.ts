@@ -4,7 +4,7 @@ import { NextResponse } from "next/server";
 
 // 2026-12-10 사이트 운영 종료: 모든 주소(화면·API·업로드 파일)를 막는다.
 // 다시 열려면 이 파일을 지우고 배포한다.
-// 서버 자료 파기(src/instrumentation.ts) 확인용으로 x-data-status 머리글에 폴더별 남은 파일 수와 지운 개수만 싣는다(이름·내용 없음).
+// 2026-12-10 서버 자료 파기(커밋 d79a329·35f5910, 디스크 159개 삭제) 확인용으로 x-data-status 머리글에 폴더별 남은 파일 수와 지운 개수만 싣는다(이름·내용 없음).
 const CLOSED_HTML = `<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>운영 종료</title></head>
